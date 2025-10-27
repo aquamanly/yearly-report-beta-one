@@ -1,0 +1,43 @@
+#myTable td:nth-child(5):contains("0%") {
+  background-color: pink;
+  color: red;
+}
+
+.zeroCancelPercentage {
+  background-color: #d6f54c;
+  color: green;
+}
+
+.highCancelPercentage {
+  background-color: pink;
+  color: red;
+}
+
+#topNetRev {
+  background-color: green;
+}
+#GrossRevenueByLocation > thead > tr > th:nth-child(1) {
+  background-color: #8aa5e6 !important;
+}
+
+#GrossRevenueByLocation > thead > tr > th:nth-child(2) {
+  background-color: #8aa5e6 !important;
+}
+#GrossRevenueByLocation > thead > tr > th:nth-child(3) {
+  background-color: #8aa5e6 !important;
+}
+#GrossRevenueByLocation > tfoot > tr > td:nth-child(1) {
+  background-color: #8aa5e6 !important;
+}
+#GrossRevenueByLocation > tfoot > tr > td:nth-child(2) {
+  background-color: #8aa5e6 !important;
+}
+#GrossRevenueByLocation > tfoot > tr > td:nth-child(3) {
+  background-color: #8aa5e6 !important;
+}
+
+@media print {
+  .page-break {
+    page-break-after: always; /* Force page break after this element */
+  }
+}
